@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "634921423006",
+    "project_id": "soda-a2d3e",
+    "storage_bucket": "soda-a2d3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634921423006:android:a1bbf85fe3e87e0f702b8f",
+        "android_client_info": {
+          "package_name": "com.example.fb_ptc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcGDeo6Q3QuJ1aWQAsaWWDmgmnEpKJRYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634921423006:android:a62c0da4638fa3f3702b8f",
+        "android_client_info": {
+          "package_name": "com.example.gtk_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcGDeo6Q3QuJ1aWQAsaWWDmgmnEpKJRYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634921423006:android:cca107b8ee8adeba702b8f",
+        "android_client_info": {
+          "package_name": "com.example.ptc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcGDeo6Q3QuJ1aWQAsaWWDmgmnEpKJRYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
